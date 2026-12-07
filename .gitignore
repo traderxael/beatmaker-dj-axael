@@ -1,1 +1,15 @@
 .vercel
+
+# Variables de entorno: nunca se versionan
+.env
+.env.*
+!.env.example
+
+# Dependencias y build
+node_modules/
+dist/
+
+# Sistema y logs
+.DS_Store
+Thumbs.db
+*.log
